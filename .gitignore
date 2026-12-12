@@ -2,4 +2,11 @@
 __pycache__
 .idea
 deploying-machine-learning-models/
-
+sb3_log
+bipedalwalker_runs/
+logs/
+logs100000/
+logs40000/
+logs50000/
+logs80000/
+videos/
